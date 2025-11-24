@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Опитувальник - Moto_Gosha</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Moto_Gosha</h1>
+    <nav>
+        <ul>
+            <li><a href="index.html">Головна</a></li>
+            <li><a href="survey.html">Опитувальник</a></li>
+            
+            <li><a href="contact.html">Контакти</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <section id="survey">
+        <h2>Опитувальник</h2>
+        <form>
+            <label for="login">Логін:</label>
+            <input type="text" id="login" name="login" required maxlength="20">
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="msg">Повідомлення:</label>
+            <textarea id="msg" name="msg"></textarea>
+
+            <label for="select">Виберіть варіант:</label>
+            <select id="select" name="select">
+                <option value="default" selected>Варіант 1</option>
+                <option value="2">Варіант 2</option>
+            </select>
+
+            <fieldset>
+                <legend>Оберіть стать:</legend>
+                <label><input type="radio" name="gender" value="male" required> Чоловік</label>
+                <label><input type="radio" name="gender" value="female"> Жінка</label>
+            </fieldset>
+
+            <label><input type="checkbox" name="agree" required> Погоджуюсь з умовами</label>
+
+            <button type="submit">Відправити</button>
+            <button type="reset">Очистити</button>
+        </form>
+    </section>
+</main>
+
+<footer>
+    <p>&copy; 2025 Moto_Gosha</p>
+</footer>
+
+</body>
+</html>
